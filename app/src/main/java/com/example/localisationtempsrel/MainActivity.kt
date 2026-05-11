@@ -1,0 +1,1 @@
+// Supprimez ce fichier manuellement pour utiliser la version Java.
